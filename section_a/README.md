@@ -1,6 +1,6 @@
 # Section A: hardware test procedure
 
-Run every command from the repository root.
+Run every command from the `dora-openarm-data-collection` folder.
 Only one program can use `can0` at a time.
 Setup is in `quest_teleop/README.md`. The firewall step in `a4` without an IP works only
 with firewalld; with ufw or no firewall pass the headset IP: `section_a/a4 <headset IP>`.
@@ -30,8 +30,8 @@ autonomous trials (Section B) were not done.
 
 ### Changes to upstream code
 
-These submodules point at lippyRobotics forks (see `.gitmodules`); the changes are the
-commits on each fork's `v1-right-section-a` branch.
+These submodules point at lippyRobotics forks; the changes are the commits on each
+fork's `v1-right-section-a` branch.
 
 - `nodes/dora-openarm`: `--align-gripper-threshold-deg` sets the right gripper angle in
   degrees above which the arm starts aligning (-30 here, so the trigger must be pulled

@@ -24,11 +24,12 @@ with any other firewall, open TCP 8443 and allow all traffic from the headset's 
 (the video and controller data use other ports). ufw rules added by the script stay after
 it ends; firewalld rules last until firewalld reloads.
 
-Clone with the submodules, and run every command from the repository root:
+The project is the `dora-openarm-data-collection` folder of the team repository. Clone
+it with the submodules, and run every command from that folder:
 
 ```bash
-git clone --recurse-submodules <repository URL>
-cd dora-openarm-data-collection
+git clone --recurse-submodules https://github.com/lippyRobotics/openarm.git
+cd openarm/dora-openarm-data-collection
 # or, in an existing clone: git submodule update --init --recursive
 ```
 
@@ -110,7 +111,7 @@ Only one program can use the CAN bus at a time. Stop the server before running
 the zeroing scripts.
 
 The Python scripts start themselves in the project environment (`.venv`), so
-`python3 quest_teleop/<script>.py` works from any shell. Run them from the repository root.
+`python3 quest_teleop/<script>.py` works from any shell. Run them from the `dora-openarm-data-collection` folder.
 
 Set the current pose as zero (the arm must be in the pose you want as zero):
 
