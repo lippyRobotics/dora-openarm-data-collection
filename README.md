@@ -2,6 +2,11 @@
 
 This repository provides data collection configurations for [OpenArm](https://openarm.dev/) with [dora-rs](https://dora-rs.ai/).
 
+> **Single OpenArm v1 right arm with a Meta Quest (lippyRobotics fork):** follow
+> [`quest_teleop/README.md`](quest_teleop/README.md) for setup and
+> [`section_a/README.md`](section_a/README.md) for the hardware tests. That setup builds the
+> CAN library before `uv sync`, so do its steps instead of the ones below.
+
 ## Setup
 
 Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and Git,

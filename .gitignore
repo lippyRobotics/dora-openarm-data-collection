@@ -20,3 +20,10 @@
 /MUJOCO_LOG.TXT
 *.txt
 *.envsubst.yaml
+# Keep the A3 gripper tables
+!/section_a/results/*.txt
+# Dataflows written by record_waypoints and record_pickup
+*.gen.yaml
+__pycache__/
+# Waypoints recorded on one arm by record_waypoints
+/quest_teleop/waypoints.json
